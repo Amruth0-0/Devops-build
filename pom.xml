@@ -79,7 +79,7 @@
     <distributionManagement>
         <repository>
             <id>local-repo</id>
-            <url>file:///C:\my-local-maven-repo</url>
+            <url>file:///Z:\my-local-maven-repo</url>
         </repository>
     </distributionManagement>
 
